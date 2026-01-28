@@ -412,7 +412,7 @@ export default function App() {
                   </motion.h1>
                   <div className="flex items-center gap-2 text-cyan-400">
                     <Shield className="w-5 h-5" />
-                    <span className="text-lg font-mono">Security Engineer | Cloud Specialist</span>
+                    <span className="text-lg font-mono">Software Developer | SOC Analyst | Cybersecurity | Cloud security</span>
                   </div>
                 </div>
                 <motion.div
