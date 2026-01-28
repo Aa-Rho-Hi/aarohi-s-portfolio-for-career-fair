@@ -438,7 +438,7 @@ export default function App() {
                   icon={<Globe />}
                   label="Portfolio"
                   value="aarohimohrir.netlify.app"
-                  link="https://aarohimohrir.netlify.app"
+                  link="https://aarohimohrir04.netlify.app"
                 />
                 <div className="flex items-center gap-3 p-3 bg-slate-800/50 rounded-lg border border-cyan-500/20">
                   <Activity className="w-5 h-5 text-green-400" />
